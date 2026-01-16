@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "nLdIOplgHRocKUaQLaN/6uUcNeJr9X66xJmITzR8ce4=",
+  "Source": "loadBalancing",
+  "BasePath": "_content/loadBalancing",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
